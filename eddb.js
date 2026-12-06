@@ -11,8 +11,8 @@ Frontier Customer Services (https://forums.frontier.co.uk/threads/elite-dangerou
 'use strict';
 var eddb = {
 	version : 425009901,
-	edsy_versions_db : [424019901,424019901,425009901,424029901], /* HTML,CSS,DB,JS */
-	edsy_lastmodified_db : 20261121,
+	edsy_versions_db : [424019901,424019901,425009901,425009901], /* HTML,CSS,DB,JS */
+	edsy_lastmodified_db : 20261206,
 	ship : {
 		 1 : {
 			fdid:128049249, fdname:'SideWinder', eddbid:18,
@@ -3495,12 +3495,13 @@ var eddb = {
 		  350 : { mtype:'icr', cost:  10560, name:'Cargo Rack (Cap: 8)',   class:3, rating:'E', cargocap:  8, fdid:128064340, fdname:'Int_CargoRack_Size3_Class1', eddbid:1193 },
 		  450 : { mtype:'icr', cost:  34330, name:'Cargo Rack (Cap: 16)',  class:4, rating:'E', cargocap: 16, fdid:128064341, fdname:'Int_CargoRack_Size4_Class1', eddbid:1194 },
 		  550 : { mtype:'icr', cost: 111570, name:'Cargo Rack (Cap: 32)',  class:5, rating:'E', cargocap: 32, fdid:128064342, fdname:'Int_CargoRack_Size5_Class1', eddbid:1195 },
+		  540 : { mtype:'icr', cost: 190000, name:'Mk II Cargo Rack (Cap: 48)',  class:5, rating:'D', cargocap: 48, reserved:{63:1,18:1,19:1}, fdid:129055284, fdname:'Int_LargeCargoRack_Size5_Class1', eddbid:null },
 		  650 : { mtype:'icr', cost: 362590, name:'Cargo Rack (Cap: 64)',  class:6, rating:'E', cargocap: 64, fdid:128064343, fdname:'Int_CargoRack_Size6_Class1', eddbid:1196 },
-		  640 : { mtype:'icr', cost: 587400, name:'Mk II Cargo Rack (Cap: 96)',  class:6, rating:'D', cargocap: 96, reserved:{63:1,18:1}, fdid:129051593, fdname:'Int_LargeCargoRack_Size6_Class1', eddbid:null },
+		  640 : { mtype:'icr', cost: 587400, name:'Mk II Cargo Rack (Cap: 96)',  class:6, rating:'D', cargocap: 96, reserved:{63:1,18:1,19:1}, fdid:129051593, fdname:'Int_LargeCargoRack_Size6_Class1', eddbid:null },
 		  750 : { mtype:'icr', cost:1178420, name:'Cargo Rack (Cap: 128)', class:7, rating:'E', cargocap:128, fdid:128064344, fdname:'Int_CargoRack_Size7_Class1', eddbid:1197 },
-		  740 : { mtype:'icr', cost:1958680, name:'Mk II Cargo Rack (Cap: 192)', class:7, rating:'D', cargocap:192, reserved:{63:1,18:1}, fdid:129034963, fdname:'Int_LargeCargoRack_Size7_Class1', eddbid:null },
+		  740 : { mtype:'icr', cost:1958680, name:'Mk II Cargo Rack (Cap: 192)', class:7, rating:'D', cargocap:192, reserved:{63:1,18:1,19:1}, fdid:129034963, fdname:'Int_LargeCargoRack_Size7_Class1', eddbid:null },
 		  850 : { mtype:'icr', cost:3829870, name:'Cargo Rack (Cap: 256)', class:8, rating:'E', cargocap:256, fdid:128064345, fdname:'Int_CargoRack_Size8_Class1', eddbid:1198 },
-		  840 : { mtype:'icr', cost:4929320, name:'Mk II Cargo Rack (Cap: 384)', class:8, rating:'D', cargocap:384, reserved:{63:1,18:1}, fdid:129034964, fdname:'Int_LargeCargoRack_Size8_Class1', eddbid:null },
+		  840 : { mtype:'icr', cost:4929320, name:'Mk II Cargo Rack (Cap: 384)', class:8, rating:'D', cargocap:384, reserved:{63:1,18:1,19:1}, fdid:129034964, fdname:'Int_LargeCargoRack_Size8_Class1', eddbid:null },
 		  151 : { mtype:'icr', cost:   6250, name:'Anti-Corrosion Cargo Rack (Cap: 1)',  class:1, rating:'E', cargocap: 1, fdid:128681641, fdname:'Int_CorrosionProofCargoRack_Size1_Class1', eddbid:1553 }, // at Palin, Sedesi
 		  161 : { mtype:'icr', cost:  12560, name:'Anti-Corrosion Cargo Rack (Cap: 2)',  class:1, rating:'F', cargocap: 2, fdid:128681992, fdname:'Int_CorrosionProofCargoRack_Size1_Class2', eddbid:1552 }, // at Palin, Sedesi
 		  251 : { mtype:'icr', cost:    NaN, name:'Anti-Corrosion Cargo Rack (Cap: 4)',  class:2, rating:'E', cargocap: 4, fdid:     null, fdname:'Int_CorrosionProofCargoRack_Size2_Class1', eddbid:null, hidden:1 }, // never released

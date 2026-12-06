@@ -10,8 +10,8 @@ Frontier Customer Services (https://forums.frontier.co.uk/threads/elite-dangerou
 */
 'use strict';
 window.edsy = new (function() {
-	var VERSIONS = [424019901,424019901,424029901,424029901]; /* HTML,CSS,DB,JS */
-	var LASTMODIFIED = 20261020;
+	var VERSIONS = [424019901,424019901,425009901,425009901]; /* HTML,CSS,DB,JS */
+	var LASTMODIFIED = 20261206;
 	
 	var EMPTY_OBJ = {};
 	var EMPTY_ARR = [];
@@ -1017,8 +1017,9 @@ window.edsy = new (function() {
 			var shipreserved = ((ship.reserved || EMPTY_OBJ)[this.slotgroup] || EMPTY_OBJ)[this.slotnum];
 			if (shipreserved && !shipreserved[module.mtype]) return false; // slot does not allow the module type (i.e. Beluga/Orca/Dolphin cabins-only slots, Panther cargo-only slots, Prospector mining/limpet/hangar slots)
 			// TODO: generalize these special cases for mk ii cargo racks, mining multi-limpet controllers, passenger cabins only in 'Cargo', 'LimpetController', 'Passenger' slots, respectively
+			// the Copperhead accepts Mk II Cargo Racks in its second and third internals slots, even though they're labeled as regular optional internals and can also accept any other module. sigh.
 			var slotname = (((ship.slotnames || EMPTY_OBJ)[this.slotgroup] || EMPTY_OBJ)[this.slotnum] || '').toUpperCase();
-			if (module.mtype == 'icr' && module.reserved && !slotname.startsWith('CARGO')) return false;
+			if (module.mtype == 'icr' && module.reserved && !(slotname.startsWith('CARGO') || (shipid == 19 && this.slotnum >= 1 && this.slotnum <= 2))) return false;
 			if (module.mtype == 'imlc' && module.reserved && !slotname.startsWith('LIMPETCONTROLLER')) return false;
 			// apparently Mk II Passenger Cabins are *not* restricted to Passenger slots, only to the ship overall
 			// if (module.mtype == 'ipc' && module.reserved && !slotname.startsWith('PASSENGER')) return false;
