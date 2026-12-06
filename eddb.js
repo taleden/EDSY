@@ -10,8 +10,8 @@ Frontier Customer Services (https://forums.frontier.co.uk/threads/elite-dangerou
 */
 'use strict';
 var eddb = {
-	version : 424029904,
-	edsy_versions_db : [424019901,424019901,424029904,424029901], /* HTML,CSS,DB,JS */
+	version : 425009901,
+	edsy_versions_db : [424019901,424019901,425009901,424029901], /* HTML,CSS,DB,JS */
 	edsy_lastmodified_db : 20261121,
 	ship : {
 		 1 : {
