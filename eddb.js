@@ -1476,7 +1476,35 @@ var eddb = {
 				40110 : { cost:907348010, mass:60.00, fdid:129046032, fdname:'AnacondaMkII_Armour_Reactive', eddbid:null, hidden:0 }, // Mk II Ablative Reactive Surface Composite
 			},
 		},
-		/* 19: multipurpose;  20: combat;  39,30: industrial;  48,49,40: exploration;  55-59,50: passenger;  60: superheavy */
+		19 : {
+			fdid:null, fdname:'MediumSmuggler01',
+			id:19, stype:'mp', name:'Copperhead', class:2, cost:71323989, retail:73249729,
+			topspd:270, bstspd:400, mnv:3, shields:220, armour:215, mass:280, fwdacc:NaN, revacc:NaN, latacc:NaN, // TODO: *acc
+			minthrust:78, boostcost:16, boostint:5, boostdur:NaN, boostmul:NaN, pitch:31, yaw:21, roll:90, pitchacc:NaN, yawacc:NaN, rollacc:NaN, minpitch:30, // TODO: boostdur,boostmul,*acc
+			heatcap:NaN, heatdismin:NaN, heatdismax:NaN, fuelcost:50, fuelreserve:0.63, hardness:55, masslock:NaN, crew:3, // TODO: heatcap,heatdismin,heatdismax,masslock
+			slots:{
+				hardpoint:[3,3,2,2,2,2],
+				utility  :[0,0,0,0],
+				component:[1,6,6,5,4,7,6,5],
+				military :[],
+				internal :[6,6,5,5,5,5,4,4,2,1],
+			},
+			stock:{
+				hardpoint:[0,0,62160,62160,0,0],
+				utility  :[0,0,0,0],
+				component:[40131,41650,42650,43551,44450,45750,46650,47530],
+				military :[],
+				internal :[30650,550,550,450,0,0,0,350,3152,3151],
+			},
+			module:{
+				40131 : { cost:        0, mass: 0.00, fdid:129051872, fdname:'MediumSmuggler01_Armour_Grade1' }, // Lightweight Alloy
+				40122 : { cost: 29299890, mass:26.00, fdid:129051873, fdname:'MediumSmuggler01_Armour_Grade2' }, // Reinforced Alloy
+				40113 : { cost: 65924760, mass:53.00, fdid:129051874, fdname:'MediumSmuggler01_Armour_Grade3' }, // Military Grade Composite
+				40114 : { cost:155802170, mass:53.00, fdid:129051875, fdname:'MediumSmuggler01_Armour_Mirrored' }, // Mirrored Surface Composite
+				40115 : { cost:172649610, mass:53.00, fdid:129051876, fdname:'MediumSmuggler01_Armour_Reactive' }, // Reactive Surface Composite
+			},
+		},
+		/* -: multipurpose;  20: combat;  39,30: industrial;  48,49,40: exploration;  55-59,50: passenger;  60: superheavy */
 	}, // eddb.ship{}
 	rank : {
 		'Alliance' : [
