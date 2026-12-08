@@ -2080,6 +2080,7 @@ var eddb = {
 		cbh_tr : { name:'Thermal Resistant', maxgrade:5, kinres:[-4,-6,-8,-10,-12], thmres:[12,19,26,33,40], expres:[-4,-6,-8,-10,-12],  mats:[ {hecowi:1}, {nic:1, hedipl:1}, {saal:1, van:1, heex:1}, {gaal:1, tun:1, heva:1}, {phal:1, mol:1, prhera:1} ], fdname:'Armour_Thermic' },
 		
 		cpp_arm : { name:'Armoured', maxgrade:5, mass:[4,8,12,16,20], integ:[40,60,80,100,120], pwrcap:[4,6,8,10,12], heateff:[-4,-6,-8,-10,-12], mats:[ {woshem:1}, {car:1, shem:1}, {car:1, shem:1, hideco:1}, {van:1, shse:1, prco:1}, {tun:1, cosh:1, codyco:1} ], fdname:'PowerPlant_Armoured' },
+		cpp_he : { name:'Heat Efficient', maxgrade:5, mass:[-5,-6.67,-10,-15.04,-20], integ:[-6.25,-6.25,-8.33,-12.5,-18.8], pwrcap:[-3.75,-3.75,-5,-7.5,-11.28], heateff:[-18.7,-25,-37.5,-56.39,-75], mats:[ {}, {sul:1, iro:1, condco:1}, {iro:1, condco:1, heex:1}, {condco:1, heex:1, coce:1, heva:1}, {deemda:1, chma:1, prhera:1, exfocr:1} ], fdname:null }, // TODO: fdname, merccoin 0,5,8,15,20
 		cpp_le : { name:'Low Emissions', maxgrade:5, mass:[4,8,12,16,20], pwrcap:[-3,-6,-9,-12,-15], heateff:[-25,-35,-45,-55,-65], mats:[ {iro:1}, {iro:1, iremda:1}, {iro:1, iremda:1, heex:1}, {ger:1, unemda:1, heva:1}, {nio:1, deemda:1, prhera:1} ], fdname:'PowerPlant_Stealth' },
 		cpp_oc : { name:'Overcharged', maxgrade:5, integ:[-5,-10,-15,-20,-25], pwrcap:[12,19,26,33,40], heateff:[5,10,15,20,25], mats:[ {sul:1}, {hecowi:1, condco:1}, {hecowi:1, condco:1, sel:1}, {hedipl:1, coce:1, cad:1}, {coce:1, chma:1, tel:1} ], fdname:'PowerPlant_Boosted' },
 		
@@ -2549,7 +2550,7 @@ var eddb = {
 			modulenames:{'Power Plant':1, 'Guardian Hybrid Power Plant':1},
 			keyattrs:['heateff'],
 			modifiable:['mass','integ','pwrcap','heateff'],
-			blueprints:['cpp_arm','cpp_le','cpp_oc','misc_agzr'],
+			blueprints:['cpp_arm','cpp_le','cpp_oc','misc_agzr','cpp_he'],
 			expeffects:['cppx_db','cppx_mon','cppx_sd','cppx_ts'],
 		},
 		

@@ -113,6 +113,9 @@ window.edsy = new (function() {
 		413101 : { name:"3A Power Plant, OCx2",                  modulehash:"JA5UG-dG0036upD8ypDCvcQ",                         tag:'C' }, // CG reward
 		414101 : { name:"4A Power Plant, OCx2",                  modulehash:"JA72G-dG0036upD8ypDCvcQ",                         tag:'C' }, // CG reward
 		415101 : { name:"5A Power Plant, OCx2",                  modulehash:"JA8cG-dG0036ur88ypDCvcQ",                         tag:'C' }, // CG reward
+		415102 : { name:"5A Power Plant, \"Heat Efficient\"",    modulehash:"KA8cG-gG_W42kPc6m00AipDEr__",                     tag:'M' }, // merccoin
+		416102 : { name:"6A Power Plant, \"Heat Efficient\"",    modulehash:"KAAAG-gG_W42kPc6m00AipDEr__",                     tag:'M' }, // merccoin
+		
 		433100 : { name:"3A FSD \"V1\", IR+FB",                  modulehash:"JAakG-bG0060upD6upD8qpDE_PcGzcQKsPc",             tag:'C' }, // CG reward
 		434100 : { name:"4A FSD \"V1\", IR+FB",                  modulehash:"JAcIG-bG0060upD6upD8qpDE_PcGzcQKsPc",             tag:'C' }, // CG reward
 		435100 : { name:"5A FSD \"V1\", IR+FB",                  modulehash:"JAdsG-bG0060upD6upD8qpDE_PcGzcQKsPc",             tag:'T' }, // human tech broker
