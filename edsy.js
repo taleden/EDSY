@@ -74,6 +74,7 @@ window.edsy = new (function() {
 		811401 : { name:"1D/F Mining Laser, \"Long Range\"",     modulehash:"JJpqG-cH_W72q006kPcAkPcEkPcInJ_KwPcQupD",         tag:'M' }, // merccoin
 		722500 : { name:"2E/F Multi-cannon, RF+HC, Phasing",     modulehash:"JHewG-iS007Uy00Yuaab600f466n600soPcv400",         tag:'C' }, // CG reward
 		722501 : { name:"2E/F Multi-cannon, \"Rapid Phase\"",    modulehash:"JHewG-oS_W6Uq00YmYqaupDesZ1m_00s_lN",             tag:'M' }, // merccoin
+		833200 : { name:"3B/F Plasma \"Rapid Plasma\"",          modulehash:"KKLuG-oG_W5EkPcKb7iYkPckkPcuoXp",                 tag:'M' }, // merccoin
 		842200 : { name:"2B/F Rail, HC+LR, FeedCas",             modulehash:"JKZyG-ZI0080-Cp8zCpT000Yyv4b000f000iu00r900",     tag:'C' }, // CG reward
 		842201 : { name:"2B/F Rail, \"Enduring Feedback\"",      modulehash:"JKZyG-iI_W90tCp8naNCraNKypDSoPcYoPceoPcilxwqv7i", tag:'M' }, // merccoin
 		842240 : { name:"2B/F Imperial Hammer, HC, SupPen",      modulehash:"JKa0G-ZP0060zcQ8u00EsPcYuDrb000f000",             tag:'C' }, // CG reward

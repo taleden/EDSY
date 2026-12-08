@@ -2052,6 +2052,7 @@ var eddb = {
 		wpn_pc : { name:'Plasma Conversion', maxgrade:5, pwrdraw:[5,10,20,30,40], damage:[-3,-5,-7,-9,-11], thmwgt:[96.1,93.4,90.6,87.6,84.5], abswgt:[3.9,6.6,9.4,12.4,15.5], mats:[ {pho:1, hecowi:1}, {hecowi:1, hedipl:1}, {hedipl:1, phal:1}, {hedipl:1, phal:1, refocr:1, confco:1}, {tec:1, thal:1, misu:1, moemfi:1 } ], fdname:'Weapon_PlasmaConversion' }, // TODO: merccoin 10,15,20,25,30
 		wpn_rf : { name:'Rapid Fire', maxgrade:5, damage:[-1,-2,-3,-4,-5], distdraw:[0,-5,-15,-25,-35], bstint:[-8,-17,-26,-35,-44], rldtime:[-25,-35,-45,-55,-65], jitter:[0.5,0.5,0.5,0.5,0.5], mats:[ {mesc:1}, {mesc:1, hedipl:1}, {splefi:1, meeq:1, pral:1}, {mocofi:1, meco:1, thal:1}, {pral:1, confco:1, tec:1} ], fdname:'Weapon_RapidFire' },
 		wpn_rp : { name:'Rapid Phase', maxgrade:5, maximumrng:[-12.5,-16.6,-25,-37.6,-50], bstint:[-7.1,-9.5,-14.3,-21.5,-28.6], ammoclip:[30,100,150,226,300], ammomax:[20.46,68.2,102.4,154,204.8], rounds:[0,0,1,1,2], jitter:[0.75,1.25,1.5,2.26,3], dmgfall:[-84.25,-50,-32.5,-15.5,-10], mats:[ {}, {mesc:1, hedipl:1, condco:1}, {splefi:1, meeq:1, pral:1}, {mocofi:1, meco:1, coce:1, thal:1}, {pral:1, confco:1, coce:1, tec:1} ], fdname:'Weapon_RapidPhase' }, // TODO: merccoin 0,10,15,20,45
+		wpn_rpl : { name:'Rapid Plasma', maxgrade:1, damage:[-5], thmload:[1], shotspd:[10.2], bstint:[-5], rldtime:[-5], mats:[ {} ], fdname:null }, // TODO: fdname, G2-5, merccoin 0,?
 		wpn_reg : { name:'Regenerative', maxgrade:5, pwrdraw:[5,6.66,10,15.04,20], damage:[4,13.3,20,30,40], distdraw:[13.8,18.33,27.5,41.35,55], maximumrng:[10,33.33,50,75.19,100], bstint:[-2.5,-8.25,-12.5,-18.8,-25], dmgfall:[-47.2,113.3,260,532.3,860], mats:[ {}, {nic:1, mocofi:1, condco:1}, {nic:1, condco:1, elar:1}, {elar:1, coce:1, poca:1, refocr:1}, {poca:1, copo:1, moemfi:1, shse:1} ], fdname:'BurstLaser_Regenerative' }, // TODO: merccoin 0,10,10,20,40
 		wpn_sr : { name:'Short Range', maxgrade:5, damage:[27,39,51,63,75], thmload:[0,10,20,30,40], maximumrng:[-10,-20,-30,-40,-50], mats:[ {nic:1}, {nic:1, mocofi:1}, {nic:1, mocofi:1, elar:1}, {mocofi:1, elar:1, copo:1}, {crinfi:1, confco:1, bico:1} ], fdname:'Weapon_ShortRange' },
 		wpn_stu : { name:'Sturdy', maxgrade:5, mass:[20,40,60,80,100], integ:[100,150,200,250,300], thmload:[-10,-15,-20,-25,-30], pierce:[20,30,40,50,60], mats:[ {nic:1}, {nic:1, shem:1}, {nic:1, shem:1, tun:1}, {zin:1, tun:1, mol:1}, {hideco:1, mol:1, tec:1} ], fdname:'Weapon_Sturdy' },
@@ -2420,8 +2421,8 @@ var eddb = {
 			name:'Plasma Accelerators',
 			modulenames:{},
 			keyattrs:['damage','distdraw','thmload','maximumrng'],
-			modifiable:['mass','integ','pwrdraw','damage','distdraw','thmload','pierce','maximumrng','bstint','ammoclip','_X_ ammomax','rldtime','jitter','dmgfall'],
-			blueprints:['wpn_eff','wpn_foc','wpn_lw','wpn_lr','wpn_oc','wpn_rf','wpn_sr','wpn_stu'],
+			modifiable:['mass','integ','pwrdraw','damage','distdraw','thmload','pierce','maximumrng','bstint','ammoclip','_X_ ammomax','rldtime','jitter','dmgfall','shotspd'],
+			blueprints:['wpn_eff','wpn_foc','wpn_lw','wpn_lr','wpn_oc','wpn_rf','wpn_sr','wpn_stu','wpn_rpl'],
 			expeffects:['wpnx_dash','wpnx_difi','wpnx_db','wpnx_fc','wpnx_muse','wpnx_os','wpnx_phse','wpnx_plsl','wpnx_sd','wpnx_tlb','wpnx_thco'],
 		},
 		
