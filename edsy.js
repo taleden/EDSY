@@ -3771,7 +3771,7 @@ if(false && current.dev) console.log("Build.fromJournal(): matched slot "+slotna
 						if (errors) errors.push(modulejson.Slot + ': Invalid priority setting: ' + modulejson.Priority);
 					}
 				} else if (errors) errors.push(modulejson.Slot + ': Invalid module: ' + modulejson.Item);
-			}
+			} else if (false && current.dev) console.log("Build.fromJournal(): ignored slot "+slotname);
 		}
 		
 		// get the hull and module costs
@@ -6730,6 +6730,7 @@ if (true && current.dev) console.log(json.Ship+' '+modulejson.Item+' leftover '+
 					CARGO            : 'internal',
 					LIMPETCONTROLLER : 'internal',
 					FIGHTERBAY       : 'internal',
+					PASSENGER        : 'internal',
 				},
 				slotNum: {},
 				shipModule: {},
