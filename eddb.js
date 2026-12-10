@@ -10,9 +10,9 @@ Frontier Customer Services (https://forums.frontier.co.uk/threads/elite-dangerou
 */
 'use strict';
 var eddb = {
-	version : 425009901,
-	edsy_versions_db : [424019901,424019901,425009901,425009901], /* HTML,CSS,DB,JS */
-	edsy_lastmodified_db : 20261206,
+	version : 425009902,
+	edsy_versions_db : [424019901,424019901,425009902,425009902], /* HTML,CSS,DB,JS */
+	edsy_lastmodified_db : 20261210,
 	ship : {
 		 1 : {
 			fdid:128049249, fdname:'SideWinder', eddbid:18,
