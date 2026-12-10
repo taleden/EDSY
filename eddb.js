@@ -1481,7 +1481,7 @@ var eddb = {
 			id:19, stype:'mp', name:'Copperhead', class:2, cost:71323989, retail:73249729,
 			topspd:270, bstspd:400, mnv:3, shields:220, armour:215, mass:280, fwdacc:NaN, revacc:NaN, latacc:NaN, // TODO: *acc
 			minthrust:78, boostcost:16, boostint:5, boostdur:NaN, boostmul:NaN, pitch:31, yaw:21, roll:90, pitchacc:NaN, yawacc:NaN, rollacc:NaN, minpitch:30, // TODO: boostdur,boostmul,*acc
-			heatcap:NaN, heatdismin:NaN, heatdismax:NaN, fuelcost:50, fuelreserve:0.63, hardness:55, masslock:NaN, crew:3, // TODO: heatcap,heatdismin,heatdismax,masslock
+			heatcap:460, heatdismin:NaN, heatdismax:52.2, fuelcost:50, fuelreserve:0.63, hardness:55, masslock:NaN, crew:3, // TODO: heatdismin,masslock
 			slots:{
 				hardpoint:[3,3,2,2,2,2],
 				utility  :[0,0,0,0],
