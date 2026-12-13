@@ -2110,7 +2110,7 @@ var eddb = {
 		icr_ecr : { name:'Expanded Cargo Rack', maxgrade:5, cargocap:[7,14,21,28,35], fdname:'CargoRack_IncreasedCapacity' },
 		icr_xcr : { name:'Extended Cargo Rack', maxgrade:4, cargocap:[10,17.2,26.5,37.5], mats:[ {}, {mesc:1, van:1, man:1}, {mesc:1, van:1, nio:1}, {meeq:1, hideco:1, tin:1, nio:1} ], fdname:'CargoRack_Extended' }, // TODO: merccoin 0,15,20,40
 		
-		ifs_sre : { name:'Scoop Rate Enhanced', maxgrade:5, scooprate:[10,20,30,40,50], pwrdraw:[3,6,9,12,15], mats:[ {pho:1, grre:1}, {chr:1, grre:1, chpr:1}, {chr:1, chpr:1, coce:1}, {chpr:2, chdi:1, prlial:1}, {tel:1, chma:1, prhera:1, prraal:1} ], fdname:'FuelScoop_ScoopRateEnhanced' }, // TODO: merccoin 10,15,20,25,35
+		ifs_sre : { name:'Scoop Rate Enhanced', maxgrade:5, scooprate:[10,20,30,40,50], pwrdraw:[3,6,9,12,15], mats:[ {pho:1, grre:1}, {chr:1, grre:1, chpr:1}, {chr:1, chpr:1, coce:1}, {chpr:2, chdi:1, prlial:1}, {tel:1, chma:1, prhera:1, prraal:1} ], fdname:'FuelScoop_ScoopRateEnhanced' }, // TODO: merccoin 10,15,20,25,30
 		
 		ifsdi_eca : { name:'Expanded Capture Arc', maxgrade:5, pwrdraw:[10,20,30,40,50], timerng:[-10,-15,-20,-25,-30], facinglim:[40,60,80,100,120], mats:[ {mesc:1}, {unenfi:1, meeq:1}, {grre:1, taenco:1, meco:1}, {meeq:1, stwaso:1, discda:1}, {meco:1, echytr:1, clscfr:1} ], fdname:'FSDinterdictor_Expanded' },
 		ifsdi_lr : { name:'Longer Range', maxgrade:5, mass:[10,15,20,25,30], pwrdraw:[10,20,30,40,50], timerng:[20,30,40,50,60], facinglim:[-10,-15,-20,-25,-30], mats:[ {unenfi:1}, {atdiwaec:1, taenco:1}, {anbuscda:1, anfste:1, opsyke:1}, {unscar:1, stwaso:1, atenar:1}, {clscda:1, echytr:1, adenca:1} ], fdname:'FSDinterdictor_LongRange' },
